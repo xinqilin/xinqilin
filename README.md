@@ -85,27 +85,27 @@ I build LLM-powered tools that make day-to-day engineering faster and safer:
 </details>
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.0%20million%20lines%20of%20code-blue)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.9%20million%20lines%20of%20code-blue)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning    280 commits    █████░░░░░░░░░░░░░░░░░░░░   22.67% 
-🌆 Daytime    330 commits    ██████░░░░░░░░░░░░░░░░░░░   26.72% 
-🌃 Evening    417 commits    ████████░░░░░░░░░░░░░░░░░   33.77% 
-🌙 Night      208 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.84%
+🌞 Morning    270 commits    █████░░░░░░░░░░░░░░░░░░░░   21.86% 
+🌆 Daytime    328 commits    ██████░░░░░░░░░░░░░░░░░░░   26.56% 
+🌃 Evening    430 commits    ████████░░░░░░░░░░░░░░░░░   34.82% 
+🌙 Night      207 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.76%
 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
 Monday       199 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.11% 
-Tuesday      182 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.74% 
+Tuesday      180 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.57% 
 Wednesday    158 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.79% 
 Thursday     133 commits    ██░░░░░░░░░░░░░░░░░░░░░░░   10.77% 
-Friday       184 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.9% 
-Saturday     156 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.63% 
-Sunday       223 commits    ████░░░░░░░░░░░░░░░░░░░░░   18.06%
+Friday       180 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.57% 
+Saturday     150 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.15% 
+Sunday       235 commits    ████░░░░░░░░░░░░░░░░░░░░░   19.03%
 
 ```
 
@@ -116,19 +116,19 @@ Sunday       223 commits    ████░░░░░░░░░░░░░�
 ⌚︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     12 hrs 32 mins      ███████████░░░░░░░░░░░░░░   44.6% 
-Markdown                 8 hrs 6 mins        ███████░░░░░░░░░░░░░░░░░░   28.82% 
-YAML                     2 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.35% 
-Groovy                   1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   6.95% 
-JavaScript               46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.73%
+Java                     10 hrs 20 mins      ██████████░░░░░░░░░░░░░░░   40.96% 
+Markdown                 8 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   32.55% 
+Groovy                   1 hr 57 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   7.73% 
+YAML                     1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   7.36% 
+Bash                     45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.02%
 
 🔥 Editors: 
-Claude Code              16 hrs 40 mins      ██████████████░░░░░░░░░░░   59.31% 
-IntelliJ IDEA            10 hrs 35 mins      █████████░░░░░░░░░░░░░░░░   37.68% 
-VS Code                  50 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.01%
+Claude Code              15 hrs 9 mins       ███████████████░░░░░░░░░░   60.01% 
+IntelliJ IDEA            9 hrs 28 mins       █████████░░░░░░░░░░░░░░░░   37.5% 
+VS Code                  37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.49%
 
 💻 Operating System: 
-Mac                      28 hrs 7 mins       █████████████████████████   100.0%
+Mac                      25 hrs 15 mins      █████████████████████████   100.0%
 
 ```
 
@@ -145,5 +145,5 @@ HTML                     4 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026
+ Last Updated on 01/12/2026
 <!--END_SECTION:waka-->
