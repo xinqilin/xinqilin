@@ -85,27 +85,27 @@ I build LLM-powered tools that make day-to-day engineering faster and safer:
 </details>
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.9%20million%20lines%20of%20code-blue)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.0%20million%20lines%20of%20code-blue)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning    270 commits    █████░░░░░░░░░░░░░░░░░░░░   21.86% 
-🌆 Daytime    328 commits    ██████░░░░░░░░░░░░░░░░░░░   26.56% 
-🌃 Evening    430 commits    ████████░░░░░░░░░░░░░░░░░   34.82% 
-🌙 Night      207 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.76%
+🌞 Morning    284 commits    █████░░░░░░░░░░░░░░░░░░░░   21.29% 
+🌆 Daytime    380 commits    ███████░░░░░░░░░░░░░░░░░░   28.49% 
+🌃 Evening    461 commits    ████████░░░░░░░░░░░░░░░░░   34.56% 
+🌙 Night      209 commits    ████░░░░░░░░░░░░░░░░░░░░░   15.67%
 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday       199 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.11% 
-Tuesday      180 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.57% 
-Wednesday    158 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.79% 
-Thursday     133 commits    ██░░░░░░░░░░░░░░░░░░░░░░░   10.77% 
-Friday       180 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.57% 
-Saturday     150 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.15% 
-Sunday       235 commits    ████░░░░░░░░░░░░░░░░░░░░░   19.03%
+Monday       218 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.34% 
+Tuesday      201 commits    ███░░░░░░░░░░░░░░░░░░░░░░   15.07% 
+Wednesday    175 commits    ███░░░░░░░░░░░░░░░░░░░░░░   13.12% 
+Thursday     166 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.44% 
+Friday       198 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.84% 
+Saturday     150 commits    ██░░░░░░░░░░░░░░░░░░░░░░░   11.24% 
+Sunday       226 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.94%
 
 ```
 
@@ -116,34 +116,34 @@ Sunday       235 commits    ████░░░░░░░░░░░░░�
 ⌚︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     10 hrs 20 mins      ██████████░░░░░░░░░░░░░░░   40.96% 
-Markdown                 8 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   32.55% 
-Groovy                   1 hr 57 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   7.73% 
-YAML                     1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   7.36% 
-Bash                     45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.02%
+Java                     9 hrs 29 mins       ███████████░░░░░░░░░░░░░░   43.93% 
+Markdown                 5 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   25.43% 
+Groovy                   1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   9.13% 
+YAML                     58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.49% 
+Bash                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.97%
 
 🔥 Editors: 
-Claude Code              15 hrs 9 mins       ███████████████░░░░░░░░░░   60.01% 
-IntelliJ IDEA            9 hrs 28 mins       █████████░░░░░░░░░░░░░░░░   37.5% 
-VS Code                  37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.49%
+Claude Code              12 hrs 26 mins      ██████████████░░░░░░░░░░░   57.56% 
+IntelliJ IDEA            8 hrs 38 mins       ██████████░░░░░░░░░░░░░░░   39.98% 
+VS Code                  31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.46%
 
 💻 Operating System: 
-Mac                      25 hrs 15 mins      █████████████████████████   100.0%
+Mac                      21 hrs 36 mins      █████████████████████████   100.0%
 
 ```
 
 **I Mostly Code in Java** 
 
 ```text
-Java                     33 repos            ████████████░░░░░░░░░░░░░   48.53% 
-Kotlin                   8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76% 
-JavaScript               7 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.29% 
-TypeScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   7.35% 
-HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   5.88%
+Java                     34 repos            ████████████░░░░░░░░░░░░░   49.28% 
+JavaScript               8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.59% 
+Kotlin                   8 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.59% 
+TypeScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   7.25% 
+HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   5.8%
 
 ```
 
 
 
- Last Updated on 01/12/2026
+ Last Updated on 02/12/2026
 <!--END_SECTION:waka-->
