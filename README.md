@@ -11,7 +11,7 @@
 
 ## 👋 About Me
 
-Senior Backend Engineer with **7+ years** in Java / Kotlin, based in Taipei, Taiwan. I engineer and maintain enterprise-scale **Billing & Payment** systems and serve as first-line support for their production issues. I also bring hands-on **SRE & Cloud** skills and build **LLM-powered developer tooling**.
+Senior Backend Engineer with **8+ years** in Java / Kotlin, based in Taipei, Taiwan. I engineer and maintain enterprise-scale **Billing & Payment** systems and serve as first-line support for their production issues. I also bring hands-on **SRE & Cloud** skills and build **LLM-powered developer tooling**.
 
 - **Backend:** Java, Kotlin, Spring Boot, MySQL (SQL performance tuning), Python, JavaScript / TypeScript; also interested in Go.
 - **SRE & Cloud:** AWS, Docker, Kubernetes, Linux, Prometheus, Grafana — and always leveling up.
