@@ -90,22 +90,22 @@ I build LLM-powered tools that make day-to-day engineering faster and safer:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning    347 commits    ██████░░░░░░░░░░░░░░░░░░░   24.1% 
-🌆 Daytime    441 commits    ███████░░░░░░░░░░░░░░░░░░   30.63% 
-🌃 Evening    474 commits    ████████░░░░░░░░░░░░░░░░░   32.92% 
-🌙 Night      178 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.36%
+🌞 Morning    348 commits    ██████░░░░░░░░░░░░░░░░░░░   24.02% 
+🌆 Daytime    435 commits    ███████░░░░░░░░░░░░░░░░░░   30.02% 
+🌃 Evening    487 commits    ████████░░░░░░░░░░░░░░░░░   33.61% 
+🌙 Night      179 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.35%
 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday       232 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.11% 
-Tuesday      229 commits    ████░░░░░░░░░░░░░░░░░░░░░   15.9% 
-Wednesday    192 commits    ███░░░░░░░░░░░░░░░░░░░░░░   13.33% 
-Thursday     184 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.78% 
-Friday       227 commits    ████░░░░░░░░░░░░░░░░░░░░░   15.76% 
-Saturday     176 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.22% 
-Sunday       200 commits    ███░░░░░░░░░░░░░░░░░░░░░░   13.89%
+Monday       232 commits    ████░░░░░░░░░░░░░░░░░░░░░   16.01% 
+Tuesday      227 commits    ████░░░░░░░░░░░░░░░░░░░░░   15.67% 
+Wednesday    216 commits    ███░░░░░░░░░░░░░░░░░░░░░░   14.91% 
+Thursday     184 commits    ███░░░░░░░░░░░░░░░░░░░░░░   12.7% 
+Friday       220 commits    ███░░░░░░░░░░░░░░░░░░░░░░   15.18% 
+Saturday     170 commits    ███░░░░░░░░░░░░░░░░░░░░░░   11.73% 
+Sunday       200 commits    ███░░░░░░░░░░░░░░░░░░░░░░   13.8%
 
 ```
 
@@ -116,34 +116,34 @@ Sunday       200 commits    ███░░░░░░░░░░░░░░�
 ⌚︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     15 hrs 19 mins      ████████████░░░░░░░░░░░░░   50.63% 
-Markdown                 6 hrs 56 mins       █████░░░░░░░░░░░░░░░░░░░░   22.91% 
-YAML                     2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.29% 
-Python                   1 hr 1 min          ░░░░░░░░░░░░░░░░░░░░░░░░░   3.4% 
-HTML                     57 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.16%
+Java                     14 hrs 47 mins      ████████████░░░░░░░░░░░░░   49.49% 
+Markdown                 6 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   21.48% 
+YAML                     3 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   10.55% 
+Text                     1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   5.66% 
+HTML                     1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   3.63%
 
 🔥 Editors: 
-Claude Code              15 hrs 34 mins      ████████████░░░░░░░░░░░░░   51.47% 
-IntelliJ IDEA            12 hrs 10 mins      ██████████░░░░░░░░░░░░░░░   40.2% 
-VS Code                  2 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   8.33%
+Claude Code              15 hrs 17 mins      ████████████░░░░░░░░░░░░░   51.16% 
+IntelliJ IDEA            11 hrs 28 mins      █████████░░░░░░░░░░░░░░░░   38.37% 
+VS Code                  3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   10.46%
 
 💻 Operating System: 
-Mac                      30 hrs 16 mins      █████████████████████████   100.0%
+Mac                      29 hrs 54 mins      █████████████████████████   100.0%
 
 ```
 
 **I Mostly Code in Java** 
 
 ```text
-Java                     35 repos            ████████████░░░░░░░░░░░░░   50.0% 
-JavaScript               8 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   11.43% 
-Kotlin                   8 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   11.43% 
-TypeScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   7.14% 
-HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   5.71%
+Java                     36 repos            ████████████░░░░░░░░░░░░░   50.7% 
+JavaScript               8 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   11.27% 
+Kotlin                   8 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   11.27% 
+TypeScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   7.04% 
+HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   5.63%
 
 ```
 
 
 
- Last Updated on 22/12/2026
+ Last Updated on 23/12/2026
 <!--END_SECTION:waka-->
